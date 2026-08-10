@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Для самой любимой ❤️</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Падающие сердечки -->
+    <div class="hearts"></div>
+
+    <!-- Навигация -->
+    <header class="header">
+      <div class="logo">❤️ Для тебя</div>
+
+      <nav>
+        <a href="#home">Главная</a>
+        <a href="#photos">Наши моменты</a>
+        <a href="#wishes">Желания</a>
+      </nav>
+    </header>
+
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="small-title">Для самой прекрасной девушки ❤️</p>
+
+        <h1>
+          Ты — моё<br />
+          <span>любимое чудо</span>
+        </h1>
+
+        <p class="hero-text">
+          Из всех людей в этом огромном мире я бы снова выбрал именно тебя.
+        </p>
+
+        <button class="love-button" onclick="scrollToPhotos()">
+          Посмотреть наши моменты ❤️
+        </button>
+      </div>
+
+      <div class="big-heart">❤️</div>
+    </section>
+
+    <!-- ЦИТАТЫ -->
+    <section class="quotes">
+      <h2>Немного о моей любви к тебе</h2>
+
+      <div class="quote-box">
+        <p id="quote">«Ты появилась в моей жизни и сделала её красивее.»</p>
+
+        <span>— с любовью ❤️</span>
+      </div>
+    </section>
+
+    <!-- ФОТО -->
+    <section id="photos" class="photos-section">
+      <p class="section-subtitle">Я тя люблю</p>
+
+      <h2>хочу фотку с тобой</h2>
+
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img src="images/photo1.jpg" alt="Наш момент" />
+          <div class="photo-text">❤️ Мой любимый человек</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="images/photo2.jpg" alt="Наш момент" />
+          <div class="photo-text">Ты прекрасна ❤️</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="images/photo3.jpg" alt="Наш момент" />
+          <div class="photo-text">Ещё один счастливый момент ❤️</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="images/photo4.jpg" alt="Наш момент" />
+          <div class="photo-text">Только ты ❤️</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="images/photo5.jpg" alt="Наш момент" />
+          <div class="photo-text">Моё счастье ❤️</div>
+        </div>
+
+        <div class="photo-card">
+          <img src="images/photo6.jpg" alt="Наш момент" />
+          <div class="photo-text">Навсегда вместе ❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЖЕЛАНИЯ -->
+    <section id="wishes" class="wishes-section">
+      <div class="wish-container">
+        <p class="section-subtitle">Маленькая просьба 💌</p>
+
+        <h2>Напиши своё желание</h2>
+
+        <p class="wish-description">
+          Здесь ты можешь написать любое желание, которое хочешь, чтобы я
+          исполнил ❤️
+        </p>
+
+        <textarea
+          id="wishInput"
+          placeholder="Напиши своё желание здесь..."
+        ></textarea>
+
+        <button class="wish-button" onclick="sendWish()">
+          Отправить желание в WhatsApp 💚
+        </button>
+
+        <p id="wishError" class="wish-error"></p>
+      </div>
+    </section>
+
+    <!-- ФИНАЛ -->
+    <section class="final-section">
+      <div class="final-heart">❤️</div>
+
+      <h2>Я люблю тебя</h2>
+
+      <p>Сегодня, завтра и каждый следующий день.</p>
+
+      <span> Навсегда твой ❤️ </span>
+    </section>
+
+    <footer>Сделано с любовью ❤️</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
